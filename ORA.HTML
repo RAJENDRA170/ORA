@@ -1,0 +1,440 @@
+```html
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ORA Group Buying Platform</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8fafc;
+color:#1e293b;
+}
+
+header{
+background:#0f172a;
+color:#fff;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.navbar{
+max-width:1200px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 20px;
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+color:#f59e0b;
+}
+
+.nav-links{
+display:flex;
+gap:20px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+font-weight:500;
+}
+
+.hero{
+background:linear-gradient(135deg,#0f172a,#1e3a8a);
+color:white;
+text-align:center;
+padding:90px 20px;
+}
+
+.hero h1{
+font-size:3rem;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:1.1rem;
+max-width:800px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+background:#f59e0b;
+color:#000;
+padding:12px 24px;
+margin-top:25px;
+border-radius:8px;
+text-decoration:none;
+font-weight:600;
+}
+
+section{
+padding:70px 20px;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+font-size:2rem;
+color:#0f172a;
+}
+
+.about p{
+line-height:1.8;
+text-align:center;
+max-width:900px;
+margin:auto;
+}
+
+.services-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.card h3{
+margin-bottom:10px;
+color:#0f172a;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:12px;
+}
+
+.form-box{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.form-group{
+margin-bottom:18px;
+}
+
+label{
+display:block;
+margin-bottom:8px;
+font-weight:600;
+}
+
+input,select,textarea{
+width:100%;
+padding:12px;
+border:1px solid #d1d5db;
+border-radius:8px;
+}
+
+.radio-group{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:10px;
+}
+
+.submit-btn{
+background:#f59e0b;
+border:none;
+padding:14px;
+width:100%;
+font-size:16px;
+font-weight:600;
+cursor:pointer;
+border-radius:8px;
+}
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+.success{
+display:none;
+background:#dcfce7;
+padding:15px;
+border-radius:8px;
+margin-top:20px;
+color:#166534;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2rem;
+}
+
+.navbar{
+flex-direction:column;
+gap:10px;
+}
+
+.nav-links{
+flex-wrap:wrap;
+justify-content:center;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="navbar">
+<div class="logo">ORA GROUP</div>
+
+<div class="nav-links">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+</header>
+
+<section class="hero" id="home">
+<h1>ORA GROUP BUYING PLATFORM</h1>
+<p>बेहतर मूल्य के लिए सामूहिक खरीद</p>
+
+<p style="margin-top:15px">
+समान आवश्यकता वाले ग्राहकों को जोड़कर बेहतर Group Rate उपलब्ध कराना।
+</p>
+
+<a href="#contact" class="btn">JOIN ORA GROUP BUYING</a>
+</section>
+
+<section id="about">
+<div class="container about">
+<h2 class="section-title">About ORA</h2>
+
+<p>
+ORA Group Buying Platform ग्राहकों को एक साथ जोड़कर बेहतर मूल्य दिलाने का कार्य करता है।
+जब समान आवश्यकता वाले कई ग्राहक निर्धारित समय सीमा के भीतर जुड़ते हैं,
+तो उन्हें सामूहिक खरीद का लाभ मिलता है और कम कीमत पर उत्पाद उपलब्ध कराए जाते हैं।
+</p>
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+<h2 class="section-title">Our Services</h2>
+
+<div class="services-grid">
+
+<div class="card">
+<h3>School Uniform Set</h3>
+<p>Play Group से Class 10 तक Complete Uniform Set.</p>
+</div>
+
+<div class="card">
+<h3>Stationery Kit</h3>
+<p>Students के लिए Complete Stationery Solutions.</p>
+</div>
+
+<div class="card">
+<h3>Cement Group Buying</h3>
+<p>JK PRO+, JK PPC और JK OPC Cement Bulk Orders.</p>
+</div>
+
+<div class="card">
+<h3>Bulk Procurement</h3>
+<p>Group Buying के माध्यम से बेहतर मूल्य प्राप्त करें।</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<div class="container">
+<h2 class="section-title">Gallery</h2>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800" alt="">
+<img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800" alt="">
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800" alt="">
+<img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=800" alt="">
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+
+<h2 class="section-title">Join ORA Group Buying</h2>
+
+<div class="form-box">
+
+<form id="oraForm">
+
+<div class="form-group">
+<label>आपको क्या चाहिए?</label>
+
+<select required>
+<option value="">Select</option>
+<option>School Uniform Set</option>
+<option>Stationery Kit</option>
+<option>Cement</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>School Name / Project Name</label>
+<input type="text" placeholder="Enter Name" required>
+</div>
+
+<div class="form-group">
+<label>Group Closing Time</label>
+
+<select required>
+<option>24 Hours</option>
+<option>48 Hours</option>
+<option>72 Hours</option>
+<option>7 Days</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Class (If Applicable)</label>
+
+<select>
+<option>Select Class</option>
+<option>Play Group</option>
+<option>Nursery</option>
+<option>LKG</option>
+<option>UKG</option>
+<option>Class 1</option>
+<option>Class 2</option>
+<option>Class 3</option>
+<option>Class 4</option>
+<option>Class 5</option>
+<option>Class 6</option>
+<option>Class 7</option>
+<option>Class 8</option>
+<option>Class 9</option>
+<option>Class 10</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Cement Type (If Applicable)</label>
+
+<select>
+<option>Select Cement</option>
+<option>JK PRO+</option>
+<option>JK PPC</option>
+<option>JK OPC</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Required Quantity</label>
+
+<select>
+<option>Select Quantity</option>
+<option>25+ Bags</option>
+<option>50+ Bags</option>
+<option>100+ Bags</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Name</label>
+<input type="text" required>
+</div>
+
+<div class="form-group">
+<label>Mobile Number</label>
+<input type="tel" required>
+</div>
+
+<div class="form-group">
+<label>Village / Area</label>
+<input type="text" required>
+</div>
+
+<button class="submit-btn" type="submit">
+JOIN ORA GROUP BUYING
+</button>
+
+<div class="success" id="successBox">
+धन्यवाद। आपकी आवश्यकता ORA में दर्ज हो गई है।
+<br><br>
+आपसे अनुरोध है कि बेहतर Group Rate के लिए थोड़ा इंतजार करें।
+</div>
+
+</form>
+
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 ORA Group Buying Platform | Better Value Through Collective Purchasing</p>
+</footer>
+
+<script>
+document
+.getElementById("oraForm")
+.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+document
+.getElementById("successBox")
+.style.display="block";
+
+this.reset();
+
+window.scrollTo({
+top:document.body.scrollHeight,
+behavior:"smooth"
+});
+});
+</script>
+
+</body>
+</html>
+```
